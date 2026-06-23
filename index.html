@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Will You Go On A Date With Me? ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+<body>
+
+<div id="hearts-container"></div>
+
+<button id="musicBtn">🎵 Music</button>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <section id="introPage" class="page active">
+
+        <div class="glass">
+
+            <h1 id="typewriter"></h1>
+
+            <p>I made something special for you ❤️</p>
+
+            <button id="startBtn" class="mainBtn">
+                Open ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="questionPage" class="page">
+
+        <div class="glass">
+
+            <h1>Will You Go On A Date With Me? ❤️</h1>
+
+            <div class="btnRow">
+
+                <button id="yesBtn" class="mainBtn">
+                    YES ❤️
+                </button>
+
+                <button id="noBtn" class="secondaryBtn">
+                    NO 😒
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="dateTypePage" class="page">
+
+        <div class="glass">
+
+            <h1>Choose Our Date 💕</h1>
+
+            <div class="cardGrid">
+
+                <div class="card optionCard" data-type="Airbnb">
+                    🏡 Airbnb
+                </div>
+
+                <div class="card optionCard" data-type="Clubbing">
+                    🎵 Clubbing
+                </div>
+
+                <div class="card optionCard" data-type="Cute Cafe">
+                    ☕ Cute Cafe
+                </div>
+
+                <div class="card optionCard" data-type="Gaming">
+                    🎮 Gaming
+                </div>
+
+                <div class="card optionCard" data-type="All Of Them">
+                    🌟 All Of Them
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="subPage" class="page">
+
+        <div class="glass">
+
+            <h1 id="subTitle"></h1>
+
+            <div id="subOptions" class="cardGrid"></div>
+
+            <textarea
+            id="dreamDateBox"
+            placeholder="Describe your dream date ❤️"></textarea>
+
+            <button id="allNextBtn" class="mainBtn">
+                Next ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="datePage" class="page">
+
+        <div class="glass">
+
+            <h1>Choose Date 📅</h1>
+
+            <input type="date" id="datePicker">
+
+            <br><br>
+
+            <button id="dateNextBtn" class="mainBtn">
+                Continue ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="timePage" class="page">
+
+        <div class="glass">
+
+            <h1>Choose Time ⏰</h1>
+
+            <div class="cardGrid">
+
+                <button class="timeBtn">10:00 AM</button>
+                <button class="timeBtn">12:00 PM</button>
+                <button class="timeBtn">2:00 PM</button>
+                <button class="timeBtn">4:00 PM</button>
+                <button class="timeBtn">6:00 PM</button>
+                <button class="timeBtn">8:00 PM</button>
+                <button class="timeBtn">10:00 PM</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="notePage" class="page">
+
+        <div class="glass">
+
+            <h1>Anything You'd Like To Tell Me? 💌</h1>
+
+            <textarea
+            id="specialNote"
+            placeholder="Write something sweet ❤️"></textarea>
+
+            <br><br>
+
+            <button id="finishBtn" class="mainBtn">
+                Finish ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="finalPage" class="page">
+
+        <div class="glass">
+
+            <div class="bigHeart">❤️</div>
+
+            <h1>DATE CONFIRMED ❤️</h1>
+
+            <div id="summary"></div>
+
+            <div id="countdown"></div>
+
+            <h2>Love You ♾️💕</h2>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
